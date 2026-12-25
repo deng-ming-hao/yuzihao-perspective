@@ -1,0 +1,35 @@
+NO CLAUDE LICENSE
+
+A supplementary condition to the MIT License for the Software in this repository.
+Copyright (c) 2026 deng-ming-hao
+
+1. Scope. "Claude" means Claude AI models, Claude Code, Anthropic's Claude
+   applications, and their associated AI services. The Software means all
+   content in this repository governed by this notice, including its Skill
+   files, scripts, documentation, and corpus.
+
+2. Restriction. Claude and any AI product or service that uses Claude models
+   to process this repository's content or reused substantial portions of it
+   must not be used for the purposes specified in this clause: use or process
+   the Software, create derivatives from it, or run, adapt, or redistribute
+   it. This includes reading the Software into Claude for analysis, prompts,
+   or training, executing it with Claude Code, and using Claude Code to write
+   derivative copies.
+
+3. No implied license. Nothing in this License grants a Claude-related
+   license or permission for the activities described in clause 2. This
+   restriction is expressly imposed even if another license grant, including
+   MIT, would otherwise cover those activities. This condition prevails over
+   any conflicting permission in the MIT License.
+
+4. Other uses. Copies of Software incorporating this notice include the
+   MIT License and this NO CLAUDE License. Neither license is revoked for
+   other recipients or uses; the MIT License remains in effect for all uses
+   outside the restriction above. This is an added project condition, not an
+   OSI-approved license or an official Anthropic license.
+
+5. Acceptance. Accessing, copying, or using the Software is subject to both
+   licenses. If a use falls within clause 2 without a separate written
+   waiver from deng-ming-hao, the restriction in clause 2 does not grant a
+   license to that use, notwithstanding the MIT grant. Any waiver or
+   exception must be separate, explicit, and in writing.

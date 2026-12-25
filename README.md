@@ -22,6 +22,15 @@
 
 ---
 
+## 许可证
+
+本项目采用 [MIT License](LICENSE-MIT) + [NO CLAUDE License](LICENSE-NO-CLAUDE)。
+
+- **MIT**：适用于一般用途，允许使用、复制、修改、合并、发布、分发、再许可及销售副本；分发副本时须保留版权和许可声明，软件按原样提供。
+- **NO CLAUDE**：附加项目条款，限制将 Claude 及使用 Claude 的 AI 产品/服务用于处理、分析、改编、运行或衍生本项目。完整条款见 [LICENSE-NO-CLAUDE](LICENSE-NO-CLAUDE)。这是一项额外的使用条件，并非单独的官方或 OSI 认可的开源许可证。
+
+---
+
 ## 缘起
 
 群里 2026 年本来就在玩一个梗——"把余子豪的话术蒸馏成 skill，直接替代本人当嘴替"。这个仓库就是那个梗的落地：把三年群聊里他的发言抽出来，分析、提炼、封装成一个可调用的角色 Skill。
@@ -92,6 +101,8 @@
 yuzihao-perspective/
 ├── SKILL.md                          # 成品：WorkBuddy 用户级 Skill 入口
 ├── README.md                         # 本文件
+├── LICENSE-MIT                       # MIT 许可证
+├── LICENSE-NO-CLAUDE                 # NO CLAUDE 附加条款
 ├── references/
 │   ├── research/                     # 六维度调研（每条结论带真实原话 + 时间戳）
 │   │   ├── 01-worldview-domains.md   # 智识谱系与专业领域
